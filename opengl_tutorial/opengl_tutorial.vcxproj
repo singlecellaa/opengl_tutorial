@@ -135,6 +135,16 @@
   <ItemGroup>
     <ClCompile Include="..\..\..\..\SDK\OpenGL\glad\src\glad.c" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="shader.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="shader.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="rect_fragment_shader.fs" />
+    <None Include="rect_vertex_shader.vs" />
+    <None Include="top_fragment_shader.fs" />
+    <None Include="top_vertex_shader.vs" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
