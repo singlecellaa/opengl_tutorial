@@ -71,11 +71,11 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath);D:\SDK\OpenGL\glfw-3.4.bin.WIN64\include;D:\SDK\OpenGL\glad\include</IncludePath>
+    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath);D:\SDK\OpenGL\glfw-3.4.bin.WIN64\include;D:\SDK\OpenGL\glad\include;include</IncludePath>
     <LibraryPath>$(VC_LibraryPath_x64);$(WindowsSDK_LibraryPath_x64);D:\SDK\OpenGL\glfw-3.4.bin.WIN64\lib-vc2022</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath);D:\SDK\OpenGL\glfw-3.4.bin.WIN64\include;D:\SDK\OpenGL\glad\include</IncludePath>
+    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath);D:\SDK\OpenGL\glfw-3.4.bin.WIN64\include;D:\SDK\OpenGL\glad\include;include</IncludePath>
     <LibraryPath>$(VC_LibraryPath_x64);$(WindowsSDK_LibraryPath_x64);D:\SDK\OpenGL\glfw-3.4.bin.WIN64\lib-vc2022</LibraryPath>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
