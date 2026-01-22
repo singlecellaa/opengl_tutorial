@@ -29,18 +29,27 @@
     <ClInclude Include="shader.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="stb_image.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <None Include="top_vertex_shader.vs">
+    <None Include="top.vs">
       <Filter>Resource Files</Filter>
     </None>
-    <None Include="top_fragment_shader.fs">
+    <None Include="top.fs">
       <Filter>Resource Files</Filter>
     </None>
-    <None Include="rect_fragment_shader.fs">
+    <None Include="rect.fs">
       <Filter>Resource Files</Filter>
     </None>
-    <None Include="rect_vertex_shader.vs">
+    <None Include="rect.vs">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="img.fs">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="img.vs">
       <Filter>Resource Files</Filter>
     </None>
   </ItemGroup>
