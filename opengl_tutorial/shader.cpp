@@ -1,4 +1,4 @@
-#include "shader.h"
+#include "Shader.h"
 
 #define compile_shader(shader_id, shader_type, shader_code) do {\
 	shader_id = glCreateShader(shader_type);\
