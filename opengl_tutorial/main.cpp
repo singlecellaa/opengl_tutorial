@@ -29,48 +29,48 @@ float lastFrame = 0.0f; // Time of last frame
 Camera camera;
 
 float vertices[] = {
-	// positions          // texture coords
-	-0.5f, -0.5f, -0.5f,  0.0f, 0.0f,
-	 0.5f, -0.5f, -0.5f,  1.0f, 0.0f,
-	 0.5f,  0.5f, -0.5f,  1.0f, 1.0f,
-	 0.5f,  0.5f, -0.5f,  1.0f, 1.0f,
-	-0.5f,  0.5f, -0.5f,  0.0f, 1.0f,
-	-0.5f, -0.5f, -0.5f,  0.0f, 0.0f,
-
-	-0.5f, -0.5f,  0.5f,  0.0f, 0.0f,
-	 0.5f, -0.5f,  0.5f,  1.0f, 0.0f,
-	 0.5f,  0.5f,  0.5f,  1.0f, 1.0f,
-	 0.5f,  0.5f,  0.5f,  1.0f, 1.0f,
-	-0.5f,  0.5f,  0.5f,  0.0f, 1.0f,
-	-0.5f, -0.5f,  0.5f,  0.0f, 0.0f,
-
-	-0.5f,  0.5f,  0.5f,  1.0f, 0.0f,
-	-0.5f,  0.5f, -0.5f,  1.0f, 1.0f,
-	-0.5f, -0.5f, -0.5f,  0.0f, 1.0f,
-	-0.5f, -0.5f, -0.5f,  0.0f, 1.0f,
-	-0.5f, -0.5f,  0.5f,  0.0f, 0.0f,
-	-0.5f,  0.5f,  0.5f,  1.0f, 0.0f,
-
-	 0.5f,  0.5f,  0.5f,  1.0f, 0.0f,
-	 0.5f,  0.5f, -0.5f,  1.0f, 1.0f,
-	 0.5f, -0.5f, -0.5f,  0.0f, 1.0f,
-	 0.5f, -0.5f, -0.5f,  0.0f, 1.0f,
-	 0.5f, -0.5f,  0.5f,  0.0f, 0.0f,
-	 0.5f,  0.5f,  0.5f,  1.0f, 0.0f,
-
-	-0.5f, -0.5f, -0.5f,  0.0f, 1.0f,
-	 0.5f, -0.5f, -0.5f,  1.0f, 1.0f,
-	 0.5f, -0.5f,  0.5f,  1.0f, 0.0f,
-	 0.5f, -0.5f,  0.5f,  1.0f, 0.0f,
-	-0.5f, -0.5f,  0.5f,  0.0f, 0.0f,
-	-0.5f, -0.5f, -0.5f,  0.0f, 1.0f,
-
-	-0.5f,  0.5f, -0.5f,  0.0f, 1.0f,
-	 0.5f,  0.5f, -0.5f,  1.0f, 1.0f,
-	 0.5f,  0.5f,  0.5f,  1.0f, 0.0f,
-	 0.5f,  0.5f,  0.5f,  1.0f, 0.0f,
-	-0.5f,  0.5f,  0.5f,  0.0f, 0.0f,
-	-0.5f,  0.5f, -0.5f,  0.0f, 1.0f
+	// positions          //normals             // texture coords
+	-0.5f, -0.5f, -0.5f,   0.0f,  0.0f, -1.0f,  0.0f, 0.0f, 
+	 0.5f, -0.5f, -0.5f,   0.0f,  0.0f, -1.0f,  1.0f, 0.0f,
+	 0.5f,  0.5f, -0.5f,   0.0f,  0.0f, -1.0f,  1.0f, 1.0f,
+	 0.5f,  0.5f, -0.5f,   0.0f,  0.0f, -1.0f,  1.0f, 1.0f,
+	-0.5f,  0.5f, -0.5f,   0.0f,  0.0f, -1.0f,  0.0f, 1.0f,
+	-0.5f, -0.5f, -0.5f,   0.0f,  0.0f, -1.0f,  0.0f, 0.0f,
+							 	  			    
+	-0.5f, -0.5f,  0.5f,   0.0f,  0.0f,  1.0f,  0.0f, 0.0f,
+	 0.5f, -0.5f,  0.5f,   0.0f,  0.0f,  1.0f,  1.0f, 0.0f,
+	 0.5f,  0.5f,  0.5f,   0.0f,  0.0f,  1.0f,  1.0f, 1.0f,
+	 0.5f,  0.5f,  0.5f,   0.0f,  0.0f,  1.0f,  1.0f, 1.0f,
+	-0.5f,  0.5f,  0.5f,   0.0f,  0.0f,  1.0f,  0.0f, 1.0f,
+	-0.5f, -0.5f,  0.5f,   0.0f,  0.0f,  1.0f,  0.0f, 0.0f,
+							 				    
+	-0.5f,  0.5f,  0.5f,   -1.0f, 0.0f,  0.0f,  1.0f, 0.0f,
+	-0.5f,  0.5f, -0.5f,   -1.0f, 0.0f,  0.0f,  1.0f, 1.0f,
+	-0.5f, -0.5f, -0.5f,   -1.0f, 0.0f,  0.0f,  0.0f, 1.0f,
+	-0.5f, -0.5f, -0.5f,   -1.0f, 0.0f,  0.0f,  0.0f, 1.0f,
+	-0.5f, -0.5f,  0.5f,   -1.0f, 0.0f,  0.0f,  0.0f, 0.0f,
+	-0.5f,  0.5f,  0.5f,   -1.0f, 0.0f,  0.0f,  1.0f, 0.0f,
+							 				    
+	 0.5f,  0.5f,  0.5f,   1.0f,  0.0f,  0.0f,  1.0f, 0.0f,
+	 0.5f,  0.5f, -0.5f,   1.0f,  0.0f,  0.0f,  1.0f, 1.0f,
+	 0.5f, -0.5f, -0.5f,   1.0f,  0.0f,  0.0f,  0.0f, 1.0f,
+	 0.5f, -0.5f, -0.5f,   1.0f,  0.0f,  0.0f,  0.0f, 1.0f,
+	 0.5f, -0.5f,  0.5f,   1.0f,  0.0f,  0.0f,  0.0f, 0.0f,
+	 0.5f,  0.5f,  0.5f,   1.0f,  0.0f,  0.0f,  1.0f, 0.0f,
+							 				    
+	-0.5f, -0.5f, -0.5f,   0.0f, -1.0f,  0.0f,  0.0f, 1.0f,
+	 0.5f, -0.5f, -0.5f,   0.0f, -1.0f,  0.0f,  1.0f, 1.0f,
+	 0.5f, -0.5f,  0.5f,   0.0f, -1.0f,  0.0f,  1.0f, 0.0f,
+	 0.5f, -0.5f,  0.5f,   0.0f, -1.0f,  0.0f,  1.0f, 0.0f,
+	-0.5f, -0.5f,  0.5f,   0.0f, -1.0f,  0.0f,  0.0f, 0.0f,
+	-0.5f, -0.5f, -0.5f,   0.0f, -1.0f,  0.0f,  0.0f, 1.0f,
+							 				    
+	-0.5f,  0.5f, -0.5f,   0.0f,  1.0f,  0.0f,  0.0f, 1.0f,
+	 0.5f,  0.5f, -0.5f,   0.0f,  1.0f,  0.0f,  1.0f, 1.0f,
+	 0.5f,  0.5f,  0.5f,   0.0f,  1.0f,  0.0f,  1.0f, 0.0f,
+	 0.5f,  0.5f,  0.5f,   0.0f,  1.0f,  0.0f,  1.0f, 0.0f,
+	-0.5f,  0.5f,  0.5f,   0.0f,  1.0f,  0.0f,  0.0f, 0.0f,
+	-0.5f,  0.5f, -0.5f,   0.0f,  1.0f,  0.0f,  0.0f, 1.0f
 };
 
 glm::vec3 cubePositions[] = {
@@ -113,7 +113,7 @@ int main() {
 	glViewport(0, 0, 800, 600);
 	glfwSetFramebufferSizeCallback(window, framebuffer_size_callback);
 
-	unsigned int VAO, VBO;
+	unsigned int VAO, VBO, objVAO;
 	glGenVertexArrays(1, &VAO);
 	glGenBuffers(1, &VBO);
 
@@ -121,12 +121,21 @@ int main() {
 	glBindBuffer(GL_ARRAY_BUFFER, VBO);
 	glBufferData(GL_ARRAY_BUFFER, sizeof(vertices), vertices, GL_STATIC_DRAW);
 	//               VBO location                                    buffer offset
-	glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 5 * sizeof(float), (void*)0);
+	glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 8 * sizeof(float), (void*)0);
 	glEnableVertexAttribArray(0); // 0 : VBO location
-	glVertexAttribPointer(1, 2, GL_FLOAT, GL_FALSE, 5 * sizeof(float), (void*)(3 * sizeof(float)));
+	glVertexAttribPointer(1, 3, GL_FLOAT, GL_FALSE, 8 * sizeof(float), (void*)(3 * sizeof(float)));
 	glEnableVertexAttribArray(1); // 1 : VBO location
+	glVertexAttribPointer(2, 2, GL_FLOAT, GL_FALSE, 8 * sizeof(float), (void*)(6 * sizeof(float)));
+	glEnableVertexAttribArray(2); // 2 : VBO location
 
-	Shader img_shader("img.vs", "img.fs");
+	glGenVertexArrays(1, &objVAO);
+	glBindVertexArray(objVAO);
+	glBindBuffer(GL_ARRAY_BUFFER, VBO);
+	//               VBO location                                    buffer offset
+	glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 8 * sizeof(float), (void*)0);
+	glEnableVertexAttribArray(0); // 0 : VBO location
+	glVertexAttribPointer(1, 3, GL_FLOAT, GL_FALSE, 8 * sizeof(float), (void*)(3 * sizeof(float)));
+	glEnableVertexAttribArray(1); // 1 : VBO location
 
 	unsigned int texture[2];
 	int width, height, nrChannels;
@@ -166,9 +175,20 @@ int main() {
 	}
 	stbi_image_free(data);
 
+	glm::vec3 lightOrigin(3.2f, 3.0f, 3.0f);
+
+	Shader img_shader("img", "obj.vs", "img.fs");
 	img_shader.use();
 	img_shader.setInt("texture1", 0);
 	img_shader.setInt("texture2", 1);
+	img_shader.setVec3("lightColor", { 1.0f, 1.0f, 1.0f });
+
+	Shader obj_shader("obj", "obj.vs", "obj.fs");
+	obj_shader.use();
+	obj_shader.setVec3("objectColor", { 1.0f, 0.5f, 0.31f });
+	obj_shader.setVec3("lightColor", { 1.0f, 1.0f, 1.0f });
+
+	Shader light_shader("light", "light.vs", "light.fs");
 
 	while (!glfwWindowShouldClose(window)) {
 		processInput(window);
@@ -176,24 +196,53 @@ int main() {
 		glClearColor(0.2f, 0.3f, 0.3f, 1.0f);
 		glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
 
+		glm::mat4 model = glm::mat4(1.0f);
+		glm::mat4 view = camera.view();
+		glm::mat4 projection = glm::perspective(camera.fov, 800.0f / 600.0f, 0.1f, 100.0f);
+
+		light_shader.use();
+		model = glm::mat4(1.0f);
+		model = glm::translate(model, lightOrigin);
+		glm::vec3 lightTrack(glm::sin(glfwGetTime()), 0.0f, glm::cos(glfwGetTime()));
+		model = glm::translate(model, lightTrack * 1.2f);
+		glm::vec3 lightPos = glm::vec3(model * glm::vec4(lightOrigin.x, lightOrigin.y, lightOrigin.z, 1.0f));
+		obj_shader.setMat4("model", model);
+		obj_shader.setMat4("view", view);
+		obj_shader.setMat4("projection", projection);
+		glBindVertexArray(objVAO);
+		glDrawArrays(GL_TRIANGLES, 0, 36);
+
 		img_shader.use();
 		glActiveTexture(GL_TEXTURE0);
 		glBindTexture(GL_TEXTURE_2D, texture[0]);
 		glActiveTexture(GL_TEXTURE1);
 		glBindTexture(GL_TEXTURE_2D, texture[1]);
-		glm::mat4 view = camera.view();
-		glm::mat4 projection = glm::perspective(camera.fov, 800.0f / 600.0f, 0.1f, 100.0f);
+		model = glm::mat4(1.0f);
 		glBindVertexArray(VAO);
 		for (int i = 0; i < 10; i++) {
-			glm::mat4 model = glm::mat4(1.0f);
+			model = glm::mat4(1.0f);
 			model = glm::translate(model, cubePositions[i]);
 			float angle = 20.0f * i;
 			model = glm::rotate(model, (float)glfwGetTime() * glm::radians(angle), glm::vec3(1.0f, 0.3f, 0.5f));
 			img_shader.setMat4("model", model);
 			img_shader.setMat4("view", view);
 			img_shader.setMat4("projection", projection);
+			img_shader.setVec3("lightPos", lightPos);
+			img_shader.setVec3("viewPos", camera.cameraPos);
 			glDrawArrays(GL_TRIANGLES, 0, 36);
 		}
+
+		obj_shader.use();
+		glm::vec3 objPos(1.2f, 1.0f, 2.0f);
+		model = glm::mat4(1.0f);
+		model = glm::translate(model, objPos);
+		obj_shader.setMat4("model", model);
+		obj_shader.setMat4("view", view);
+		obj_shader.setMat4("projection", projection);
+		obj_shader.setVec3("lightPos", lightPos);
+		obj_shader.setVec3("viewPos", camera.cameraPos);
+		glBindVertexArray(objVAO);
+		glDrawArrays(GL_TRIANGLES, 0, 36);
 
 		glfwPollEvents();
 		glfwSwapBuffers(window);

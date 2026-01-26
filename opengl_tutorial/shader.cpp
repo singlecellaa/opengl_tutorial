@@ -10,11 +10,11 @@
 #define check_error(object, error_type) do {\
 	if (!success) {\
 		glGetShaderInfoLog(object, 512, NULL, infoLog);\
-		std::cout << "ERROR::SHADER::" << error_type <<"\n" << infoLog << std::endl;\
+		std::cout << "ERROR::SHADER::" << name << "::"<< error_type <<"\n" << infoLog << std::endl;\
 	}\
 } while (0)
 
-Shader::Shader(const char* vertexPath, const char* fragmentPath) {
+Shader::Shader(const char* name, const char* vertexPath, const char* fragmentPath): name(name) {
 	std::ifstream vShaderFile, fShaderFile;
 	std::string vertexCode, fragmentCode;
 	const char *vShaderCode, *fShaderCode;
@@ -35,7 +35,7 @@ Shader::Shader(const char* vertexPath, const char* fragmentPath) {
 		vertexCode = vShaderStream.str();
 		fragmentCode = fShaderStream.str();
 	} catch (std::ifstream::failure& e) {
-		std::cout << "ERROR::SHADER::FILE_NOT_SUCCESFULLY_READ" << std::endl;
+		std::cout << "ERROR::SHADER::" << name << "::FILE_NOT_SUCCESFULLY_READ" << std::endl;
 	}
 	vShaderCode = vertexCode.c_str();
 	fShaderCode = fragmentCode.c_str();
@@ -75,4 +75,9 @@ void Shader::setFloat(const std::string& name, float value) const {
 
 void Shader::setMat4(const std::string& name, const glm::mat4& mat) const {
 	glUniformMatrix4fv(glGetUniformLocation(ID, name.c_str()), 1, GL_FALSE, &mat[0][0]);
+}
+
+void Shader::setVec3(const std::string& name, const glm::vec3& value) const
+{
+	glUniform3fv(glGetUniformLocation(ID, name.c_str()), 1, &value[0]);
 }

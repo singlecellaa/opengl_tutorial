@@ -43,8 +43,11 @@
     <None Include="img.fs">
       <Filter>Resource Files</Filter>
     </None>
-    <None Include="img.vs">
+    <None Include="obj.vs">
       <Filter>Resource Files</Filter>
     </None>
+    <None Include="obj.fs" />
+    <None Include="light.fs" />
+    <None Include="light.vs" />
   </ItemGroup>
 </Project>
